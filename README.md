@@ -1,7 +1,7 @@
 # Ex06 BMI Calculator
-## NAME:SATHANA V
-## REGISTER NUMBER:212224220091
-## Date:08-12-2026
+## NAME:GAJALAKSHMI V
+## REGISTER NUMBER:212223040047
+
 
 ## AIM
 To create a BMI calculator using React Router 
